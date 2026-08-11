@@ -1,0 +1,8 @@
+/build/
+/bin/
+/third_party/imgui/
+/third_party/zydis/
+/.vs/
+*.user
+*.suo
+sentinelre_layout.ini
